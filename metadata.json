@@ -1,0 +1,6 @@
+{
+  "name": "Trimaan Real Estate And Developer",
+  "description": "Indian real estate marketplace for residential, commercial, plots, and agricultural properties across Chandigarh Tricity and Punjab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
